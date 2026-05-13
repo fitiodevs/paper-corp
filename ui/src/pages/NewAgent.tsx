@@ -98,15 +98,15 @@ export function NewAgent() {
 
   useEffect(() => {
     setBreadcrumbs([
-      { label: "Agents", href: "/agents" },
-      { label: "New Agent" },
+      { label: "Personas", href: "/agents" },
+      { label: "Nova persona" },
     ]);
   }, [setBreadcrumbs]);
 
   useEffect(() => {
     if (isFirstAgent) {
-      if (!name) setName("CEO");
-      if (!title) setTitle("CEO");
+      if (!name) setName("Operador Principal");
+      if (!title) setTitle("Operador Principal");
     }
   }, [isFirstAgent]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -211,7 +211,7 @@ export function NewAgent() {
         <div className="px-4 pb-2">
           <input
             className="w-full bg-transparent outline-none text-sm text-muted-foreground placeholder:text-muted-foreground/40"
-            placeholder="Title (e.g. VP of Engineering)"
+            placeholder="Título (ex.: Designer, Crítico, Arquiteto)"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
           />
@@ -307,7 +307,7 @@ export function NewAgent() {
         {/* Footer */}
         <div className="border-t border-border px-4 py-3">
           {isFirstAgent && (
-            <p className="text-xs text-muted-foreground mb-2">This will be the CEO</p>
+            <p className="text-xs text-muted-foreground mb-2">Esta será a persona principal</p>
           )}
           {formError && (
             <p className="text-xs text-destructive mb-2">{formError}</p>

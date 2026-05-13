@@ -1,13 +1,13 @@
 {
   "id": "/",
-  "name": "Paperclip",
-  "short_name": "Paperclip",
-  "description": "AI-powered project management and agent coordination platform",
+  "name": "Fitio Ops",
+  "short_name": "Fitio Ops",
+  "description": "Orquestração de personas e agentes Fitio",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#18181b",
+  "theme_color": "#0817A1",
   "background_color": "#18181b",
   "icons": [
     {
