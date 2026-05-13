@@ -1,0 +1,19 @@
+{
+  "search": "Buscar",
+  "newIssue": "Nova tarefa",
+  "dashboard": "Painel",
+  "inbox": "Caixa de entrada",
+  "section": {
+    "work": "Trabalho",
+    "company": "Empresa"
+  },
+  "issues": "Tarefas",
+  "routines": "Rotinas",
+  "goals": "Metas",
+  "workspaces": "Workspaces",
+  "org": "Organização",
+  "skills": "Skills",
+  "costs": "Custos",
+  "activity": "Atividade",
+  "settings": "Configurações"
+}

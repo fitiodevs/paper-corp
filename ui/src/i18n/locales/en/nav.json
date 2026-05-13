@@ -1,0 +1,19 @@
+{
+  "search": "Search",
+  "newIssue": "New Issue",
+  "dashboard": "Dashboard",
+  "inbox": "Inbox",
+  "section": {
+    "work": "Work",
+    "company": "Company"
+  },
+  "issues": "Issues",
+  "routines": "Routines",
+  "goals": "Goals",
+  "workspaces": "Workspaces",
+  "org": "Org",
+  "skills": "Skills",
+  "costs": "Costs",
+  "activity": "Activity",
+  "settings": "Settings"
+}
