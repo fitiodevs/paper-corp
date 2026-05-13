@@ -1,0 +1,112 @@
+paper-corp
+==========
+
+This product is a fork of Paperclip (https://github.com/paperclipai/paperclip).
+Both the original work and this fork are distributed under the MIT License.
+See the LICENSE file for full terms.
+
+---
+
+Original work
+-------------
+
+Paperclip — "the open-source app everyone uses to manage agents at work"
+
+  Copyright (c) 2025 Paperclip AI
+  https://github.com/paperclipai/paperclip
+  https://paperclip.ing
+
+All credit for the upstream design, architecture, server, UI, adapters,
+plugin system, governance model, heartbeat-execution engine, and original
+documentation belongs to Paperclip AI and its contributors.
+
+---
+
+Fork (paper-corp)
+-----------------
+
+  Copyright (c) 2026 Fitio Devs
+  https://github.com/fitiodevs/paper-corp
+
+paper-corp is a community fork that adds internationalization (i18n) and
+fork-specific defaults on top of the upstream Paperclip code base. It does
+not claim ownership of any upstream code, design, or documentation.
+
+The fork follows MIT obligations:
+
+  - Original copyright notice is preserved (see LICENSE).
+  - This NOTICE file documents authorship and provenance.
+  - Modifications are described below and tracked in CHANGELOG.md.
+
+The fork's intent is to be **upstream-friendly**: where reasonable, the
+goal is to upstream changes back to paperclipai/paperclip rather than
+diverge indefinitely.
+
+---
+
+Summary of changes introduced by paper-corp
+-------------------------------------------
+
+(See CHANGELOG.md for the per-commit log.)
+
+1. Branding / defaults (commit `a0a23706`)
+   - UI title and PWA manifest renamed to "Fitio Ops" (replaces "Paperclip"
+     in `ui/index.html` and `ui/public/site.webmanifest`).
+   - CSS theme tokens (`ui/src/index.css`) tuned for the fork's brand color
+     palette while preserving Tailwind v4 OKLCH structure.
+   - Heartbeat scheduler default raised from 30s to 300s in
+     `server/src/config.ts` (lower cost for solo / hobby deployments).
+   - Onboarding and "new agent" copy translated to Brazilian Portuguese
+     in `ui/src/components/OnboardingWizard.tsx` and
+     `ui/src/pages/NewAgent.tsx`. (These strings will be re-migrated to
+     the i18n system in a follow-up sprint.)
+
+2. Internationalization infrastructure (commit `30bceb09`)
+   - Added dependencies: `react-i18next`, `i18next`,
+     `i18next-browser-languagedetector`.
+   - New module `ui/src/i18n/` with locale resources under
+     `ui/src/i18n/locales/<locale>/<namespace>.json`.
+   - New component `ui/src/components/LanguageSwitcher.tsx`, mounted in
+     `SidebarAccountMenu` as a "Preferences"-style entry.
+   - Locale persistence via `localStorage` key `paperclip.locale`.
+   - Initial namespaces: `nav.json`, `common.json`. Initial locales:
+     `en` (canonical source of truth) and `pt-BR`.
+   - Pilot migration of `ui/src/components/Sidebar.tsx` to `t()`.
+
+3. i18n lote 1.5 — sidebar / breadcrumb (commit `68ab4beb`)
+   - Migrated `SidebarSection`, `SidebarProjects`, `SidebarAgents`,
+     `SidebarCompanyMenu`, and `BreadcrumbBar` to `t()` with
+     interpolation (`{{label}}`, `{{name}}`, `{{count}}`).
+   - Added ~38 new keys spanning `nav.sort.*`, `nav.projects.*`,
+     `nav.agents.*`, `nav.company.*`, `nav.section.*`, and
+     `common.{done,edit,updating,signOut,signingOut}`.
+
+No upstream files were removed. No upstream license terms were altered.
+All upstream code, copyright headers, and attributions remain intact.
+
+---
+
+Trademarks
+----------
+
+"Paperclip" and the Paperclip logo are property of Paperclip AI and are
+used here solely for accurate attribution. paper-corp is not affiliated
+with, endorsed by, or sponsored by Paperclip AI.
+
+"Fitio" is a product of Fitio Devs and is used solely as the fork
+identifier in this distribution.
+
+---
+
+Third-party dependencies
+------------------------
+
+Like the upstream project, paper-corp depends on a number of open-source
+libraries listed in `package.json` and `pnpm-lock.yaml`. Each retains its
+original license. Notable new dependencies added by the fork:
+
+  - i18next (MIT)                                — i18next/i18next
+  - react-i18next (MIT)                          — i18next/react-i18next
+  - i18next-browser-languagedetector (MIT)       — i18next/i18next-browser-languagedetector
+
+Refer to the respective project pages for full license text.

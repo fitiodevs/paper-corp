@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use paper-corp in academic or technical writing, please cite both this fork and the upstream Paperclip project."
+title: "paper-corp: a Brazilian Portuguese / i18n fork of Paperclip"
+abstract: >
+  paper-corp is a community fork of paperclipai/paperclip that introduces
+  first-class internationalization (i18n) infrastructure based on react-i18next
+  and ships Brazilian Portuguese (pt-BR) translations for the control-plane UI.
+  The fork is upstream-friendly: it tracks paperclipai/paperclip closely,
+  contributes meaningful changes back as PRs, and preserves all upstream
+  copyright and attribution.
+authors:
+  - name: "Fitio Devs"
+    website: "https://github.com/fitiodevs"
+license: MIT
+repository-code: "https://github.com/fitiodevs/paper-corp"
+url: "https://github.com/fitiodevs/paper-corp"
+version: "1.0.0"
+date-released: "2026-05-13"
+keywords:
+  - paperclip
+  - paperclip-fork
+  - i18n
+  - internationalization
+  - localization
+  - pt-BR
+  - portuguese
+  - agent-orchestration
+  - ai-agents
+references:
+  - type: software
+    title: "Paperclip"
+    abstract: "Open-source orchestration for AI agents — the upstream project."
+    authors:
+      - name: "Paperclip AI"
+        website: "https://paperclip.ing"
+    repository-code: "https://github.com/paperclipai/paperclip"
+    url: "https://paperclip.ing"
+    license: MIT
+    year: 2025
