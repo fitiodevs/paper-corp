@@ -3,9 +3,13 @@
   "newIssue": "Nova tarefa",
   "dashboard": "Painel",
   "inbox": "Caixa de entrada",
+  "openSidebar": "Abrir menu lateral",
   "section": {
     "work": "Trabalho",
-    "company": "Empresa"
+    "company": "Empresa",
+    "actions": "Ações de {{label}}",
+    "collapse": "Recolher {{label}}",
+    "expand": "Expandir {{label}}"
   },
   "issues": "Tarefas",
   "routines": "Rotinas",
@@ -15,5 +19,49 @@
   "skills": "Skills",
   "costs": "Custos",
   "activity": "Atividade",
-  "settings": "Configurações"
+  "settings": "Configurações",
+  "sort": {
+    "top": "Topo",
+    "alphabetical": "Alfabética",
+    "recent": "Recentes"
+  },
+  "projects": {
+    "title": "Projetos",
+    "new": "Novo projeto",
+    "sectionActions": "Ações da seção Projetos",
+    "browse": "Ver todos os projetos",
+    "sort": "Ordenação de projetos",
+    "pausedByBudget": "Projeto pausado por orçamento"
+  },
+  "agents": {
+    "title": "Agentes",
+    "new": "Novo agente",
+    "sectionActions": "Ações da seção Agentes",
+    "browse": "Ver todos os agentes",
+    "sort": "Ordenação de agentes",
+    "resume": "Retomar agente",
+    "pause": "Pausar agente",
+    "edit": "Editar agente",
+    "budgetPaused": "Pausado por orçamento",
+    "pausedByBudget": "Agente pausado por orçamento",
+    "budgetLimitTooltip": "Agente foi pausado pelo limite de orçamento",
+    "live": "{{count}} ativos",
+    "openActions": "Abrir ações de {{name}}",
+    "toastPaused": "Agente pausado",
+    "toastResumed": "Agente retomado",
+    "toastErrorPause": "Não foi possível pausar o agente",
+    "toastErrorResume": "Não foi possível retomar o agente"
+  },
+  "company": {
+    "openSwitcher": "Abrir seletor de workspace {{name}}",
+    "openSwitcherEmpty": "Abrir seletor de workspace",
+    "selectWorkspace": "Selecionar workspace",
+    "switchWorkspace": "Trocar workspace",
+    "noWorkspaces": "Nenhum workspace",
+    "addCompany": "Adicionar empresa…",
+    "invite": "Convidar pessoas",
+    "inviteTo": "Convidar pessoas para {{name}}",
+    "settings": "Configurações da empresa",
+    "reorder": "Reordenar {{name}}"
+  }
 }

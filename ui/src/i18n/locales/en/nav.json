@@ -3,9 +3,13 @@
   "newIssue": "New Issue",
   "dashboard": "Dashboard",
   "inbox": "Inbox",
+  "openSidebar": "Open sidebar",
   "section": {
     "work": "Work",
-    "company": "Company"
+    "company": "Company",
+    "actions": "{{label}} actions",
+    "collapse": "Collapse {{label}}",
+    "expand": "Expand {{label}}"
   },
   "issues": "Issues",
   "routines": "Routines",
@@ -15,5 +19,49 @@
   "skills": "Skills",
   "costs": "Costs",
   "activity": "Activity",
-  "settings": "Settings"
+  "settings": "Settings",
+  "sort": {
+    "top": "Top",
+    "alphabetical": "Alphabetical",
+    "recent": "Recent"
+  },
+  "projects": {
+    "title": "Projects",
+    "new": "New project",
+    "sectionActions": "Projects section actions",
+    "browse": "Browse projects",
+    "sort": "Project sort",
+    "pausedByBudget": "Project paused by budget"
+  },
+  "agents": {
+    "title": "Agents",
+    "new": "New agent",
+    "sectionActions": "Agents section actions",
+    "browse": "Browse agents",
+    "sort": "Agent sort",
+    "resume": "Resume agent",
+    "pause": "Pause agent",
+    "edit": "Edit agent",
+    "budgetPaused": "Budget paused",
+    "pausedByBudget": "Agent paused by budget",
+    "budgetLimitTooltip": "Agent was paused by budget limits",
+    "live": "{{count}} live",
+    "openActions": "Open actions for {{name}}",
+    "toastPaused": "Agent paused",
+    "toastResumed": "Agent resumed",
+    "toastErrorPause": "Could not pause agent",
+    "toastErrorResume": "Could not resume agent"
+  },
+  "company": {
+    "openSwitcher": "Open {{name}} workspace switcher",
+    "openSwitcherEmpty": "Open workspace switcher",
+    "selectWorkspace": "Select workspace",
+    "switchWorkspace": "Switch workspace",
+    "noWorkspaces": "No workspaces",
+    "addCompany": "Add company...",
+    "invite": "Invite people",
+    "inviteTo": "Invite people to {{name}}",
+    "settings": "Company settings",
+    "reorder": "Reorder {{name}}"
+  }
 }

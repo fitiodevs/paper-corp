@@ -4,5 +4,10 @@
     "description": "Escolha o idioma da interface.",
     "english": "Inglês",
     "portugueseBrazil": "Português (Brasil)"
-  }
+  },
+  "done": "Concluído",
+  "edit": "Editar",
+  "updating": "Atualizando…",
+  "signOut": "Sair",
+  "signingOut": "Saindo…"
 }
